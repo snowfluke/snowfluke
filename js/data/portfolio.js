@@ -8,7 +8,7 @@ import { header, linked, sheetFromRows, wrapped } from "../sheet.js";
 const c = (await import(`./content.${lang}.js`)).default;
 
 const EMAIL = "awalariansyah7@gmail.com";
-const STATS_DATE = "2026-09";
+const STATS_DATE = "2026-11";
 const RESUME_FILES = {
   en: "downloads/awal-ariansyah-resume.pdf",
   id: "downloads/awal-ariansyah-resume-id.pdf",
@@ -81,14 +81,20 @@ const experience = sheetFromRows({
 // The prose in content.*.js rounds the same numbers down.
 const PPU = "PT-Perkasa-Pilar-Utama";
 const PROJECTS = [
-  [`${PPU}/ppu-paddle-ocr`, "75771", "136", "TypeScript, ONNX Runtime"],
-  [`${PPU}/ppu-ocv`, "76438", "30", "TypeScript, OpenCV.js"],
-  [`${PPU}/ppu-yolo-onnx-inference`, "65", "41", "TypeScript, ONNX Runtime"],
-  [`${PPU}/ppu-pdf`, "385", "17", "TypeScript"],
-  [`${PPU}/ppu-doclayout`, "262", "14", "TypeScript, ONNX Runtime"],
-  [`${PPU}/testate`, null, "12", "TypeScript, Hono, SolidJS"],
-  ["snowfluke/indo-g2p", "720", "8", "TypeScript"],
-  [`${PPU}/ppu-uniface`, "49", "5", "TypeScript, ONNX Runtime"],
+  [`${PPU}/ppu-paddle-ocr`, "245530", "153", "TypeScript, ONNX Runtime"],
+  [`${PPU}/ppu-ocv`, "246685", "30", "TypeScript, OpenCV.js"],
+  [`${PPU}/ppu-yolo-onnx-inference`, "193", "41", "TypeScript, ONNX Runtime"],
+  [`${PPU}/ppu-pdf`, "570", "17", "TypeScript"],
+  [`${PPU}/ppu-doclayout`, "255", "17", "TypeScript, ONNX Runtime"],
+  [`${PPU}/testate`, null, "15", "TypeScript, Hono, SolidJS"],
+  ["snowfluke/indo-g2p", "274", "10", "TypeScript"],
+  [`${PPU}/monita`, null, "9", "Rust, Axum, SQLite"],
+  ["snowfluke/tech-lead-skills", null, "9", "Agent skills, Python"],
+  [`${PPU}/ppu-uniface`, "563", "5", "TypeScript, ONNX Runtime"],
+  [`${PPU}/ppu-indra-ocr`, "1029", "4", "TypeScript, ONNX Runtime"],
+  ["snowfluke/engineering-skills", null, "2", "Agent skills, Python"],
+  ["snowfluke/audionesia-dataset-gen", null, "2", "TypeScript, SolidJS"],
+  ["snowfluke/algotank", null, "2", "TypeScript"],
   ["snowfluke/tiny6-paddleocr", null, "1", "TypeScript, WASM SIMD"],
 ];
 const lastProjectRow = PROJECTS.length + 1;

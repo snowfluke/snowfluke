@@ -5,22 +5,22 @@ export default {
 
   about: {
     headline:
-      "Backend engineer for OCR and computer vision systems. Team lead of 3 engineers at PT. Perkasa Pilar Utama, Jakarta. Author of an OCR SDK with 75,000+ npm downloads a month.",
+      "Backend engineer for OCR and computer vision systems. Team lead of 3 engineers at PT. Perkasa Pilar Utama, Jakarta. Author of an OCR SDK with 245,000+ npm downloads a month.",
     email: "Email",
     resume: "Resume",
     resumeLink: "Download PDF, one page",
     summary: "Summary",
     summaryLines: [
       "Software engineer since 2022. I build OCR and computer vision libraries in TypeScript, and backend systems in Go and TypeScript.",
-      "My open-source OCR SDK, ppu-paddle-ocr, has 75,000+ npm downloads a month. Counted {date}.",
+      "My open-source OCR SDK, ppu-paddle-ocr, has 245,000+ npm downloads a month. Counted {date}.",
       "I lead a team of 3 engineers in the custom software division at PT. Perkasa Pilar Utama (PPU) and maintain its open-source libraries.",
     ],
     skills: "Skills",
     skillRows: [
-      ["Languages", "TypeScript, JavaScript, Go, Python, Kotlin, SQL"],
+      ["Languages", "TypeScript, JavaScript, Go, Rust, Python, Kotlin, SQL"],
       [
         "Backend",
-        "Bun, Node.js, Hono, Elysia, Fiber, Express. REST and OpenAPI, WebSocket, microservices.",
+        "Bun, Node.js, Hono, Elysia, Fiber, Express, Axum. REST and OpenAPI, WebSocket, microservices.",
       ],
       ["Data", "PostgreSQL, MongoDB, SQLite, Redis, RabbitMQ, Drizzle ORM, S3"],
       [
@@ -73,8 +73,11 @@ export default {
         location: "Jakarta Utara, Indonesia",
         highlights: [
           "Lead a team of 3 engineers in the custom software division, train new engineers, and direct the AI experiment team in LLM and computer vision work.",
+          "Help write the team's engineering standards: principles and technical rules with citable rule IDs, written for engineers and AI agents to read.",
+          "Manage the company GitHub organization: team access set from a property on each repository, and Reviewer-chan, a pull request review bot that each repository calls through one shared workflow.",
+          "Share my AI-assisted development workflow with the team as two open-source libraries of agent skills, tech-lead-skills and engineering-skills, which take a product from an idea to a reviewed pull request.",
           "Architected and developed Oksara, the company OCR product, end to end in TypeScript, Bun, and ONNX Runtime. It runs in production at 2 client companies and extracts data from 5 document types: national ID cards, vehicle ownership books, receipts, resumes, and bank statements.",
-          "Open-sourced the OCR and image processing core of Oksara as ppu-paddle-ocr and ppu-ocv. Each package now has 75,000+ npm downloads a month.",
+          "Open-sourced the OCR and image processing core of Oksara as ppu-paddle-ocr and ppu-ocv. Each package now has 245,000+ npm downloads a month.",
           "Engineered a payment reconciliation platform, now in production, in Go with 3 services (API gateway, scheduler, data collector) on PostgreSQL, RabbitMQ, and Redis, monitored with Prometheus and Grafana.",
           "Built an R&D prototype (Mar - Sep 2024): an Android app in Kotlin that sends encrypted, compressed messages over LoRa long-range radio without internet.",
         ],
@@ -106,18 +109,30 @@ export default {
     // Keyed by repository name.
     what: {
       "ppu-paddle-ocr":
-        "PaddleOCR SDK for Node.js, Bun, Deno, browsers, and React Native. 75,000+ npm downloads a month, 185,000+ in total. About 140 ms for a receipt at 99.5% character accuracy on the published benchmark.",
+        "PaddleOCR SDK for Node.js, Bun, Deno, browsers, and React Native. 245,000+ npm downloads a month, 640,000+ in total. About 140 ms for a receipt at 99.5% character accuracy on the published benchmark.",
       "ppu-ocv":
-        "Chainable, type-safe image processing on top of OpenCV.js. 76,000+ npm downloads a month.",
+        "Chainable, type-safe image processing on top of OpenCV.js. 246,000+ npm downloads a month.",
       "ppu-yolo-onnx-inference": "YOLOv11 object detection in Bun and the browser. No Python.",
       "ppu-pdf":
-        "Text extraction from digital PDFs. Converts scanned PDFs to canvas. 380+ npm downloads a month.",
+        "Text extraction from digital PDFs. Converts scanned PDFs to canvas. 570+ npm downloads a month.",
       "ppu-doclayout":
-        "PP-DocLayout V2 and V3 document layout analysis for Bun and Node.js. 260+ npm downloads a month.",
+        "PP-DocLayout V2 and V3 document layout analysis for Bun and Node.js. 250+ npm downloads a month.",
       testate:
         "Snapshot and restore tool for test databases. Break the data, put it back in seconds.",
       "indo-g2p":
-        "Indonesian grapheme-to-phoneme converter for text-to-speech. Zero dependencies. 700+ npm downloads a month.",
+        "Indonesian grapheme-to-phoneme converter for text-to-speech. Zero dependencies. 270+ npm downloads a month.",
+      monita:
+        "Self-hosted site reliability tool in one Rust binary with SQLite: uptime checks, cron heartbeats, incidents, alerts, and public status pages.",
+      "tech-lead-skills":
+        "Agent skills for a tech lead that take a product from an idea to reviewed code, with specs and cards that trace back to acceptance criteria.",
+      "ppu-indra-ocr":
+        "Indra OCR SDK for Node.js, Bun, Deno, browsers, and React Native. Turns images and PDFs into markdown, text, and layout blocks. 1,000+ npm downloads a month.",
+      "engineering-skills":
+        "Agent skills for engineers that take a card to a reviewed pull request, tests first.",
+      "audionesia-dataset-gen":
+        "Builds Indonesian text-to-speech training datasets: phoneme-balanced scripts, recording in the browser, and StyleTTS2 export.",
+      algotank:
+        "Browser game that teaches algorithms to people who do not program, children included. Players write rules for a tank and watch it battle.",
       "ppu-uniface": "Face detection and recognition. A port of the Python uniface library.",
       "tiny6-paddleocr":
         "PP-OCRv6 tiny on WASM SIMD kernels. Zero runtime dependencies, no onnxruntime.",
