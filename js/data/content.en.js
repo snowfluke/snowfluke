@@ -7,8 +7,6 @@ export default {
     headline:
       "Backend engineer for OCR and computer vision systems. Team lead of 3 engineers at PT. Perkasa Pilar Utama, Jakarta. Author of an OCR SDK with 75,000+ npm downloads a month.",
     email: "Email",
-    availability: "Availability",
-    availabilityText: "Open to remote roles. Based in Jakarta (UTC+7). Notice period: 1 month.",
     resume: "Resume",
     resumeLink: "Download PDF, one page",
     summary: "Summary",

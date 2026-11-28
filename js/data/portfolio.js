@@ -29,7 +29,6 @@ const about = sheetFromRows({
     [null, wrapped(c.about.headline)],
     [],
     [c.about.email, linked(EMAIL, `mailto:${EMAIL}`)],
-    [c.about.availability, wrapped(c.about.availabilityText)],
     [c.about.resume, linked(c.about.resumeLink, RESUME_PDF)],
     ["GitHub", linked("snowfluke", "https://github.com/snowfluke")],
     [
