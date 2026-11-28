@@ -78,7 +78,7 @@ export default {
           "Share my AI-assisted development workflow with the team as two open-source libraries of agent skills, tech-lead-skills and engineering-skills, which take a product from an idea to a reviewed pull request.",
           "Architected and developed Oksara, the company OCR product, end to end in TypeScript, Bun, and ONNX Runtime. It runs in production at 2 client companies and extracts data from 5 document types: national ID cards, vehicle ownership books, receipts, resumes, and bank statements.",
           "Open-sourced the OCR and image processing core of Oksara as ppu-paddle-ocr and ppu-ocv. Each package now has 245,000+ npm downloads a month.",
-          "Engineered a payment reconciliation platform, now in production, in Go with 3 services (API gateway, scheduler, data collector) on PostgreSQL, RabbitMQ, and Redis, monitored with Prometheus and Grafana.",
+          "Engineered a financial reconciliation platform, now in production, in Go and React. It pulls transaction files from partner banks over SFTP, IMAP, and HTTP, runs configurable matching rules, and shows matched, unmatched, and flagged records for operators to resolve. One Go binary runs 3 roles (API gateway, scheduler, browser recorder) on PostgreSQL, monitored with Prometheus and Grafana.",
           "Built an R&D prototype (Mar - Sep 2024): an Android app in Kotlin that sends encrypted, compressed messages over LoRa long-range radio without internet.",
         ],
       },

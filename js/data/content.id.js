@@ -76,7 +76,7 @@ export default {
           "Membagikan alur kerja pengembangan berbantuan AI kepada tim sebagai dua library agent skill open source, tech-lead-skills dan engineering-skills, yang membawa produk dari ide sampai pull request yang sudah direview.",
           "Merancang dan membangun Oksara, produk OCR perusahaan, dari awal sampai akhir dengan TypeScript, Bun, dan ONNX Runtime. Oksara berjalan di production pada 2 perusahaan klien dan mengekstrak data dari 5 jenis dokumen: KTP, BPKB, struk, CV, dan rekening koran.",
           "Merilis inti OCR dan image processing Oksara sebagai open source: ppu-paddle-ocr dan ppu-ocv. Masing-masing kini diunduh 245.000+ kali per bulan di npm.",
-          "Membangun platform rekonsiliasi pembayaran, kini di production, dengan Go dan 3 service (API gateway, scheduler, data collector) di atas PostgreSQL, RabbitMQ, dan Redis, dipantau dengan Prometheus dan Grafana.",
+          "Membangun platform rekonsiliasi keuangan, kini di production, dengan Go dan React. Platform ini menarik file transaksi dari bank mitra lewat SFTP, IMAP, dan HTTP, menjalankan aturan pencocokan yang bisa dikonfigurasi, dan menampilkan data yang cocok, tidak cocok, dan ditandai untuk diselesaikan operator. Satu binary Go menjalankan 3 peran (API gateway, scheduler, perekam browser) di atas PostgreSQL, dipantau dengan Prometheus dan Grafana.",
           "Membuat prototipe R&D (Mar - Sep 2024): aplikasi Android dengan Kotlin yang mengirim pesan terenkripsi dan terkompresi lewat radio jarak jauh LoRa tanpa internet.",
         ],
       },
