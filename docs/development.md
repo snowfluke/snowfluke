@@ -5,7 +5,6 @@ How to run, write, and deploy the site. HTML, CSS, and JavaScript modules. No fr
 ## Run
 
 ```sh
-bun install     # oxlint and oxfmt only
 npm run dev     # builds blog/index.json, then serves http://localhost:3000
 ```
 
@@ -103,7 +102,7 @@ The page is small, so round trips decide how fast it feels, not bytes.
 
 - `index.html` holds two generated blocks. `npm run head` writes both, and `tests/head.test.mjs` fails when either is stale.
   - A `modulepreload` link for every module that `js/main.js` imports. Without that list the browser finds the modules level by level, one round trip for each level. The links are low priority, so they do not take bandwidth from the first paint.
-  - The screen stylesheets, inlined in one `<style>` tag. The first paint then needs the HTML alone. The files in `css/` stay the source: edit them, never the inlined copy. `oxfmt` skips `index.html` for this reason.
+  - The screen stylesheets, inlined in one `<style>` tag. The first paint then needs the HTML alone. The files in `css/` stay the source: edit them, never the inlined copy. `bun fmt` skips `index.html` for this reason.
 - Run `npm run head` after you change an import or a stylesheet. `npm run dev` runs it for you.
 - The XLSX writer, the markdown parser and the inactive language load on demand. Keep them behind a dynamic `import()`.
 - The font is self-hosted in `assets/fonts/`. `js/main.js` adds `css/font.css` after the first render, so the font never delays the first paint. Do not add a third-party stylesheet: it blocks the first paint.
@@ -115,7 +114,7 @@ The page is small, so round trips decide how fast it feels, not bytes.
 ## Checks
 
 ```sh
-npm run check   # oxlint, oxfmt --check, tests
+npm run check   # bun lint, bun fmt --check, tests (needs Bun 1.5)
 npm run fmt     # format
 ```
 

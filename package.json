@@ -10,13 +10,9 @@
     "head": "node scripts/build-head.mjs",
     "dev": "node scripts/build-blog.mjs && node scripts/build-head.mjs && python3 -m http.server 3000",
     "test": "node --test tests/*.test.mjs",
-    "lint": "oxlint",
-    "fmt": "oxfmt",
-    "fmt:check": "oxfmt --check",
-    "check": "oxlint && oxfmt --check && node --test tests/*.test.mjs"
-  },
-  "devDependencies": {
-    "oxfmt": "^0.68.0",
-    "oxlint": "^1.83.0"
+    "lint": "bun lint --no-script",
+    "fmt": "bun fmt --no-script",
+    "fmt:check": "bun fmt --no-script --check",
+    "check": "bun lint --no-script && bun fmt --no-script --check && node --test tests/*.test.mjs"
   }
 }
